@@ -1,7 +1,7 @@
 #Welcome
 Welcome to the HoloAtelier wiki!
-* User guide
+* [[User guide|User-guide]]
 
 #For developers
-* Software architecture
-* HoloLens technical limitations
+* [[Software architecture|Software-architecture]]
+* [[HoloLens technical limitations|HoloLens-technical-limitations]]
