@@ -1,0 +1,1 @@
+Hand input from the `HandsManager` only contains position information for each hand, in world coordinates. It does not contain orientation information. Therefore, freedrawing in HoloAtelier renders the cursor at the hand's center rather than the fingertip.
